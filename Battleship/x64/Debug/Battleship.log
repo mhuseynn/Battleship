@@ -1,0 +1,51 @@
+﻿  battleship.cpp
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(11,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(25,17): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(49,21): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(79,22): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(80,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(94,22): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(95,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(124,22): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(125,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(126,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(140,22): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(141,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(142,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(172,22): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(173,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(174,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(175,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(189,22): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(190,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(191,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(192,26): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(219,18): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(245,22): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(275,23): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(276,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(290,23): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(291,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(320,23): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(321,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(322,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(336,23): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(337,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(338,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(367,23): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(368,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(369,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(370,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(384,23): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(385,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(386,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(387,27): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(439,16): warning C4309: 'initializing': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(524,17): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(528,17): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(555,17): warning C4309: '=': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(567,16): warning C4309: 'initializing': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(604,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(701,13): warning C4309: 'initializing': truncation of constant value
+C:\Users\Huseyn\source\repos\Battleship\Battleship\battleship.cpp(701,22): warning C4309: 'initializing': truncation of constant value
+  Battleship.vcxproj -> C:\Users\Huseyn\source\repos\Battleship\x64\Debug\Battleship.exe
